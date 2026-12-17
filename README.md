@@ -13,13 +13,9 @@ Mình dùng dự án này để tổ chức các cách làm việc với AI thà
 product-finance-agent-skills/
 ├── README.md
 ├── catalog.json
-├── SOURCES.md
-├── LICENSE.md
-├── LICENSE-REVIEW.md
 └── skills/
     ├── product/
     ├── finance-and-fund-management/
     ├── automate/
     └── office-suites/
 ```
-
