@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .rounded-xs {
+    border-radius: 2px;
+  }
+
+  .rounded-sm {
+    rounded: 4px;
+  }
+
+  .rounded-md {
+    rounded: 6px;
+  }
+
+  .rounded-lg {
+    rounded: 8px;
+  }
+
+  .rounded-xl {
+    border-radius: 10px;
+  }
+
+  .rounded-xxl {
+    border-radius: 500px;
+  }
+}

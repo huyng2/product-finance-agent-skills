@@ -1,0 +1,370 @@
+[
+  {
+    "name": "business-analyst",
+    "group": "Product Skills",
+    "path": "skills/product/business-analyst",
+    "description": "Phân tích yêu cầu, quy trình hiện tại/tương lai, quy tắc nghiệp vụ và tiêu chí nghiệm thu.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "prd-architect-v3",
+    "group": "Product Skills",
+    "path": "skills/product/prd-architect-v3",
+    "description": "Viết PRD chi tiết với wireframe, đặc tả thành phần và logic màn hình.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "product-discovery",
+    "group": "Product Skills",
+    "path": "skills/product/product-discovery",
+    "description": "Làm rõ vấn đề, phản biện giả định và xác thực giải pháp trước khi triển khai.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "product-strategist",
+    "group": "Product Skills",
+    "path": "skills/product/product-strategist",
+    "description": "Xây dựng định hướng sản phẩm, phạm vi tính năng và đặc tả giải pháp.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "product-research",
+    "group": "Product Skills",
+    "path": "skills/product/product-research",
+    "description": "Nghiên cứu thị trường, đối thủ, công nghệ và trải nghiệm sản phẩm.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "ba-phac-luong",
+    "group": "Product Skills",
+    "path": "skills/product/ba-phac-luong",
+    "description": "Phác luồng nghiệp vụ bằng sơ đồ chữ, tập trung vào vai trò, trạng thái, quyết định và ngoại lệ trước khi dựng sơ đồ chi tiết.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "ba-ve-luong",
+    "group": "Product Skills",
+    "path": "skills/product/ba-ve-luong",
+    "description": "Chuyển quy trình thành sơ đồ chỉnh sửa được, có nhãn bước, vai trò, điều kiện rẽ nhánh và chú giải rõ ràng.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "ba-trinh-bay-luong",
+    "group": "Product Skills",
+    "path": "skills/product/ba-trinh-bay-luong",
+    "description": "Biên tập sơ đồ nghiệp vụ để dễ review và trình bày, giữ nguyên ý nghĩa, điều kiện và khả năng chỉnh sửa.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "ba-luong-tuong-tac",
+    "group": "Product Skills",
+    "path": "skills/product/ba-luong-tuong-tac",
+    "description": "Tạo góc nhìn quy trình có thể bấm vào từng bước hoặc vai trò để xem giải thích, dữ liệu và quy tắc liên quan.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "user-guide-writer",
+    "group": "Product Skills",
+    "path": "skills/product/user-guide-writer",
+    "description": "Viết hướng dẫn sử dụng ngắn gọn theo thao tác, điều kiện và kết quả.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "ux-ui-designer",
+    "group": "Product Skills",
+    "path": "skills/product/ux-ui-designer",
+    "description": "Thiết kế giao diện, design system, màu sắc và typography.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "frontend-dev",
+    "group": "Product Skills",
+    "path": "skills/product/frontend-dev",
+    "description": "Xây dựng giao diện web, component, trạng thái và tích hợp API.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "qa-engineer",
+    "group": "Product Skills",
+    "path": "skills/product/qa-engineer",
+    "description": "Tổ chức kiểm thử đầu cuối, tự động hóa kiểm thử và nghiệm thu người dùng.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "prompt-engineer",
+    "group": "Product Skills",
+    "path": "skills/product/prompt-engineer",
+    "description": "Thiết kế prompt, tối ưu ngữ cảnh và quy trình làm việc với AI agent.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "skill-creator",
+    "group": "Product Skills",
+    "path": "skills/product/skill-creator",
+    "description": "Đóng gói năng lực thành skill tái sử dụng với cấu trúc và hướng dẫn rõ ràng.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "master-pm",
+    "group": "Product Skills",
+    "path": "skills/product/master-pm",
+    "description": "Lập kế hoạch, chia việc và điều phối các vai trò AI trong dự án.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "ai-handoff-specialist",
+    "group": "Product Skills",
+    "path": "skills/product/ai-handoff-specialist",
+    "description": "Đóng gói đặc tả, tài liệu và ngữ cảnh để bàn giao cho AI khác tiếp tục triển khai.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "ui_ux_expert",
+    "group": "Product Skills",
+    "path": "skills/product/ui_ux_expert",
+    "description": "Thiết kế phần mềm tài chính nhiều dữ liệu, ưu tiên thao tác nhanh và xử lý ngoại lệ.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "product-owner",
+    "group": "Product Skills",
+    "path": "skills/product/product-owner",
+    "description": "Làm rõ ý tưởng, phản biện yêu cầu, định nghĩa luồng UX và PRD ban đầu.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "feasibility-assessment",
+    "group": "Product Skills",
+    "path": "skills/product/feasibility-assessment",
+    "description": "Đánh giá tính khả thi về giá trị, công nghệ, dữ liệu, vận hành, chi phí và tiến độ; đề xuất điều kiện triển khai.",
+    "sourceType": "created-in-project",
+    "license": "MIT"
+  },
+  {
+    "name": "stakeholder-management",
+    "group": "Product Skills",
+    "path": "skills/product/stakeholder-management",
+    "description": "Lập bản đồ bên liên quan, quyền quyết định, trách nhiệm, kế hoạch trao đổi và xử lý bất đồng.",
+    "sourceType": "created-in-project",
+    "license": "MIT"
+  },
+  {
+    "name": "roadmapping",
+    "group": "Product Skills",
+    "path": "skills/product/roadmapping",
+    "description": "Xây dựng roadmap theo mục tiêu, ưu tiên, năng lực và phụ thuộc; quản lý đánh đổi và thay đổi kế hoạch.",
+    "sourceType": "created-in-project",
+    "license": "MIT"
+  },
+  {
+    "name": "ims",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/ims",
+    "description": "Thiết kế tổng thể hệ thống quản lý đầu tư, ranh giới module và nguồn dữ liệu chuẩn.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "pm",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/pm",
+    "description": "Rà soát phân bổ tài sản, thực thi chiến lược, giao dịch và hiệu quả danh mục.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "compliance",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/compliance",
+    "description": "Thiết kế kiểm soát trước giao dịch, hạn mức, danh sách hạn chế và cơ chế ngoại lệ.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "operation",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/operation",
+    "description": "Thiết kế vận hành lệnh, phân bổ, đối soát và xử lý ngoại lệ.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "accounting",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/accounting",
+    "description": "Rà soát ghi nhận giao dịch, hạch toán, tiền, vị thế và khả năng truy vết.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "market-trends-report",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/market-trends-report",
+    "description": "Phân tích xu hướng thị trường theo bằng chứng, phân biệt sự kiện với diễn giải và trình bày hàm ý cho sản phẩm hoặc doanh nghiệp.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "financial-budget",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/financial-budget",
+    "description": "Lập ngân sách và theo dõi thực tế, dự báo và chênh lệch với giả định, kỳ dữ liệu và quy tắc dấu rõ ràng.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "business-review",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/business-review",
+    "description": "Tổ chức báo cáo kết quả kinh doanh theo mục tiêu, KPI, nguyên nhân chênh lệch và quyết định cần chốt.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "team-alignment",
+    "group": "Finance and Fund Management",
+    "path": "skills/finance-and-fund-management/team-alignment",
+    "description": "Chuẩn bị tài liệu thống nhất mục tiêu, phạm vi, vai trò, cách phối hợp và quyết định của một đội hoặc sáng kiến.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "fund_scraper",
+    "group": "Automate",
+    "path": "skills/automate/fund_scraper",
+    "description": "Thu thập tổng NAV, NAV/chứng chỉ quỹ và số lượng chứng chỉ quỹ lưu hành.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-pm",
+    "group": "Automate",
+    "path": "skills/automate/flow-pm",
+    "description": "Điều phối công việc phân tích và tự động hóa quy trình qua các vai trò chuyên trách.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-discovery-analyst",
+    "group": "Automate",
+    "path": "skills/automate/flow-discovery-analyst",
+    "description": "Truy vết quy trình hiện tại từ dữ liệu nguồn đến báo cáo đầu ra dựa trên bằng chứng.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-data-contract-specialist",
+    "group": "Automate",
+    "path": "skills/automate/flow-data-contract-specialist",
+    "description": "Chuẩn hóa trường dữ liệu, khóa, đơn vị, kỳ dữ liệu và trạng thái thiếu dữ liệu.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-process-architect",
+    "group": "Automate",
+    "path": "skills/automate/flow-process-architect",
+    "description": "Thiết kế công việc xử lý, phụ thuộc, điểm duyệt, chạy lại và theo dõi trạng thái.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-presentation-builder",
+    "group": "Automate",
+    "path": "skills/automate/flow-presentation-builder",
+    "description": "Quy định cách chuyển dữ liệu đã duyệt thành bảng, biểu đồ, báo cáo và slide.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "flow-validation-gate",
+    "group": "Automate",
+    "path": "skills/automate/flow-validation-gate",
+    "description": "Kiểm tra toàn tuyến từ nguồn đến đầu ra, tính đúng và khả năng tái lập kết quả.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "memory-tracker",
+    "group": "Automate",
+    "path": "skills/automate/memory-tracker",
+    "description": "Theo dõi tiến độ, quyết định, thay đổi và bộ nhớ dự án để duy trì ngữ cảnh giữa các phiên làm việc.",
+    "sourceType": "local-collection",
+    "license": "Not specified in supplied local files"
+  },
+  {
+    "name": "caveman",
+    "group": "Automate",
+    "path": "skills/automate/caveman",
+    "description": "Rút gọn cách trả lời của AI để tiết kiệm token và giảm độ dài nội dung.",
+    "sourceType": "third-party-mit",
+    "license": "MIT (upstream)"
+  },
+  {
+    "name": "documents",
+    "group": "Office Suites",
+    "path": "skills/office-suites/documents",
+    "description": "Soạn và biên tập tài liệu có cấu trúc: báo cáo, đề xuất, biên bản và hướng dẫn; tạo DOCX hoặc Markdown theo yêu cầu.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "presentations",
+    "group": "Office Suites",
+    "path": "skills/office-suites/presentations",
+    "description": "Chuyển mục tiêu và nội dung nguồn thành bài trình chiếu có mạch kể chuyện, thông điệp từng slide và file chỉnh sửa được khi công cụ hỗ trợ.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "spreadsheets",
+    "group": "Office Suites",
+    "path": "skills/office-suites/spreadsheets",
+    "description": "Tổ chức và phân tích bảng tính, thiết kế công thức, kiểm tra đối chiếu và trình bày kết quả với giả định rõ ràng.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "pdf",
+    "group": "Office Suites",
+    "path": "skills/office-suites/pdf",
+    "description": "Đọc, trích xuất, tổng hợp và tạo PDF; giữ dấu vết theo trang và kiểm tra bố cục trong giới hạn công cụ sẵn có.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "template-creator",
+    "group": "Office Suites",
+    "path": "skills/office-suites/template-creator",
+    "description": "Thiết kế template tài liệu, bảng tính hoặc bài trình chiếu từ yêu cầu và mẫu được phép sử dụng; tách nội dung cố định khỏi trường cần điền.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  },
+  {
+    "name": "visualize",
+    "group": "Office Suites",
+    "path": "skills/office-suites/visualize",
+    "description": "Chọn và xây hình thức trực quan phù hợp với câu hỏi: biểu đồ, sơ đồ, mô phỏng hoặc giao diện HTML tương tác bằng công cụ sẵn có.",
+    "sourceType": "independent-public",
+    "license": "MIT"
+  }
+]

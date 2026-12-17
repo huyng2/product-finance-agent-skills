@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .border-b-thin {
+    @apply border-b-[0.5px] border-border-2;
+  }
+
+  .border-t-thin {
+    @apply border-t-[0.5px] border-border-2;
+  }
+
+  .border-l-thin {
+    @apply border-l-[0.5px] border-border-2;
+  }
+
+  .border-r-thin {
+    @apply border-r-[0.5px] border-border-2;
+  }
+
+  .border-x-thin {
+    @apply border-x-[0.5px] border-border-2;
+  }
+
+  .border-y-thin {
+    @apply border-y-[0.5px] border-border-2;
+  }
+}

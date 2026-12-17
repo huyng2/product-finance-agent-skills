@@ -1,0 +1,39 @@
+/* Desktop (default) */
+:root {
+  font-size: 16px; /* 1rem = 16px */
+
+  --spacing-xs: 4px;
+  --spacing-s: 8px;
+  --spacing-m: 12px;
+  --spacing-l: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+}
+
+/* Tablet */
+html.tablet,
+html.normal-tablet,
+html.large-tablet {
+  font-size: 14px !important; /* 1rem = 14px */
+
+  --spacing-xs: 2px;
+  --spacing-s: 4px;
+  --spacing-m: 6px;
+  --spacing-l: 8px;
+  --spacing-xl: 10px;
+  --spacing-2xl: 12px;
+}
+
+/* Mobile */
+html.mobile,
+html.normal-mobile,
+html.large-mobile {
+  font-size: 12px !important; /* 1rem = 12px */
+
+  --spacing-xs: 1px;
+  --spacing-s: 2px;
+  --spacing-m: 3px;
+  --spacing-l: 4px;
+  --spacing-xl: 5px;
+  --spacing-2xl: 6px;
+}

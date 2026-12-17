@@ -1,0 +1,6 @@
+interface:
+  display_name: "BA · Phân tích nghiệp vụ"
+  short_description: "Phân tích yêu cầu, rule, ngoại lệ và luồng BA"
+  default_prompt: "Dùng $business-analyst để phân tích nghiệp vụ này, làm rõ luồng và gợi ý bước tiếp theo phù hợp."
+policy:
+  allow_implicit_invocation: true

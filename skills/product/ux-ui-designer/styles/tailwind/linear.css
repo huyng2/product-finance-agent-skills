@@ -1,0 +1,27 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.linear-1 {
+  @apply bg-gradient-to-r from-green-6 to-white;
+}
+
+.linear-2 {
+  @apply bg-gradient-to-r from-blue-6 to-white;
+}
+
+.linear-3 {
+  @apply bg-gradient-to-r from-red-6 to-white;
+}
+
+.linear-4 {
+  @apply bg-gradient-to-r from-yellow-6 to-white;
+}
+
+.linear-5 {
+  @apply bg-gradient-to-r from-purple-6 to-white;
+}
+
+.linear-card {
+  @apply bg-gradient-to-r from-card-gradient-1 to-card-gradient-2;
+} */

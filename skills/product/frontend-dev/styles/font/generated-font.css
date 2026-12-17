@@ -1,0 +1,705 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Generated file – DO NOT EDIT */
+
+/* Default — desktop */
+:root.desktop {
+  --font-h1-size: 48px;
+  --font-h1-height: 72px;
+  --font-h2-size: 40px;
+  --font-h2-height: 60px;
+  --font-h3-size: 33px;
+  --font-h3-height: 50px;
+  --font-h4-size: 28px;
+  --font-h4-height: 42px;
+  --font-h5-size: 24px;
+  --font-h5-height: 36px;
+  --font-h6-size: 16px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 20px;
+  --font-title-20-height: 32px;
+  --font-title-16-size: 16px;
+  --font-title-16-height: 24px;
+  --font-body-14-size: 14px;
+  --font-body-14-height: 24px;
+  --font-body-13-size: 13px;
+  --font-body-13-height: 20px;
+  --font-caption-12-size: 12px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 11px;
+  --font-caption-11-height: 16px;
+  --font-caption-10-size: 10px;
+  --font-caption-10-height: 14px;
+  --font-button-s-size: 12px;
+  --font-button-s-height: 16px;
+  --font-button-m-size: 14px;
+  --font-button-m-height: 20px;
+  --font-button-l-size: 16px;
+  --font-button-l-height: 24px;
+  --font-caption-2-size: 13px;
+  --font-caption-2-height: 20px;
+}
+
+/* Default — tablet */
+:root.tablet {
+  --font-h1-size: 44px;
+  --font-h1-height: 66px;
+  --font-h2-size: 36px;
+  --font-h2-height: 54px;
+  --font-h3-size: 30px;
+  --font-h3-height: 45px;
+  --font-h4-size: 26px;
+  --font-h4-height: 38px;
+  --font-h5-size: 22px;
+  --font-h5-height: 32px;
+  --font-h6-size: 16px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 18px;
+  --font-title-20-height: 28px;
+  --font-title-16-size: 15px;
+  --font-title-16-height: 22px;
+  --font-body-14-size: 13px;
+  --font-body-14-height: 22px;
+  --font-body-13-size: 12px;
+  --font-body-13-height: 18px;
+  --font-caption-12-size: 11px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 10px;
+  --font-caption-11-height: 14px;
+  --font-caption-10-size: 9px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 11px;
+  --font-button-s-height: 15px;
+  --font-button-m-size: 13px;
+  --font-button-m-height: 18px;
+  --font-button-l-size: 15px;
+  --font-button-l-height: 22px;
+  --font-caption-2-size: 12px;
+  --font-caption-2-height: 18px;
+}
+
+/* Default — mobile */
+:root.mobile {
+  --font-h1-size: 38px;
+  --font-h1-height: 58px;
+  --font-h2-size: 32px;
+  --font-h2-height: 48px;
+  --font-h3-size: 26px;
+  --font-h3-height: 40px;
+  --font-h4-size: 22px;
+  --font-h4-height: 32px;
+  --font-h5-size: 18px;
+  --font-h5-height: 28px;
+  --font-h6-size: 14px;
+  --font-h6-height: 22px;
+  --font-title-20-size: 15px;
+  --font-title-20-height: 24px;
+  --font-title-16-size: 13px;
+  --font-title-16-height: 20px;
+  --font-body-14-size: 12px;
+  --font-body-14-height: 20px;
+  --font-body-13-size: 11px;
+  --font-body-13-height: 17px;
+  --font-caption-12-size: 10px;
+  --font-caption-12-height: 14px;
+  --font-caption-11-size: 9px;
+  --font-caption-11-height: 13px;
+  --font-caption-10-size: 8px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 10px;
+  --font-button-s-height: 14px;
+  --font-button-m-size: 12px;
+  --font-button-m-height: 17px;
+  --font-button-l-size: 14px;
+  --font-button-l-height: 20px;
+  --font-caption-2-size: 11px;
+  --font-caption-2-height: 16px;
+}
+
+/* large — desktop */
+:root.large-desktop {
+  --font-h1-size: 50px;
+  --font-h1-height: 72px;
+  --font-h2-size: 42px;
+  --font-h2-height: 60px;
+  --font-h3-size: 35px;
+  --font-h3-height: 50px;
+  --font-h4-size: 30px;
+  --font-h4-height: 42px;
+  --font-h5-size: 26px;
+  --font-h5-height: 36px;
+  --font-h6-size: 18px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 22px;
+  --font-title-20-height: 32px;
+  --font-title-16-size: 18px;
+  --font-title-16-height: 24px;
+  --font-body-14-size: 16px;
+  --font-body-14-height: 24px;
+  --font-body-13-size: 15px;
+  --font-body-13-height: 20px;
+  --font-caption-12-size: 14px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 13px;
+  --font-caption-11-height: 16px;
+  --font-caption-10-size: 12px;
+  --font-caption-10-height: 14px;
+  --font-button-s-size: 14px;
+  --font-button-s-height: 16px;
+  --font-button-m-size: 16px;
+  --font-button-m-height: 20px;
+  --font-button-l-size: 18px;
+  --font-button-l-height: 24px;
+  --font-caption-2-size: 13px;
+  --font-caption-2-height: 20px;
+}
+
+/* large — tablet */
+:root.large-tablet {
+  --font-h1-size: 46px;
+  --font-h1-height: 66px;
+  --font-h2-size: 38px;
+  --font-h2-height: 54px;
+  --font-h3-size: 32px;
+  --font-h3-height: 45px;
+  --font-h4-size: 28px;
+  --font-h4-height: 38px;
+  --font-h5-size: 24px;
+  --font-h5-height: 32px;
+  --font-h6-size: 18px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 20px;
+  --font-title-20-height: 28px;
+  --font-title-16-size: 17px;
+  --font-title-16-height: 22px;
+  --font-body-14-size: 15px;
+  --font-body-14-height: 22px;
+  --font-body-13-size: 14px;
+  --font-body-13-height: 18px;
+  --font-caption-12-size: 13px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 12px;
+  --font-caption-11-height: 14px;
+  --font-caption-10-size: 11px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 13px;
+  --font-button-s-height: 15px;
+  --font-button-m-size: 15px;
+  --font-button-m-height: 18px;
+  --font-button-l-size: 17px;
+  --font-button-l-height: 22px;
+  --font-caption-2-size: 12px;
+  --font-caption-2-height: 18px;
+}
+
+/* large — mobile */
+:root.large-mobile {
+  --font-h1-size: 40px;
+  --font-h1-height: 58px;
+  --font-h2-size: 34px;
+  --font-h2-height: 48px;
+  --font-h3-size: 28px;
+  --font-h3-height: 40px;
+  --font-h4-size: 24px;
+  --font-h4-height: 32px;
+  --font-h5-size: 20px;
+  --font-h5-height: 28px;
+  --font-h6-size: 16px;
+  --font-h6-height: 22px;
+  --font-title-20-size: 17px;
+  --font-title-20-height: 24px;
+  --font-title-16-size: 15px;
+  --font-title-16-height: 20px;
+  --font-body-14-size: 14px;
+  --font-body-14-height: 20px;
+  --font-body-13-size: 13px;
+  --font-body-13-height: 17px;
+  --font-caption-12-size: 12px;
+  --font-caption-12-height: 14px;
+  --font-caption-11-size: 11px;
+  --font-caption-11-height: 13px;
+  --font-caption-10-size: 10px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 12px;
+  --font-button-s-height: 14px;
+  --font-button-m-size: 14px;
+  --font-button-m-height: 17px;
+  --font-button-l-size: 16px;
+  --font-button-l-height: 20px;
+  --font-caption-2-size: 11px;
+  --font-caption-2-height: 16px;
+}
+
+/* normal — desktop */
+:root.normal-desktop {
+  --font-h1-size: 48px;
+  --font-h1-height: 72px;
+  --font-h2-size: 40px;
+  --font-h2-height: 60px;
+  --font-h3-size: 33px;
+  --font-h3-height: 50px;
+  --font-h4-size: 28px;
+  --font-h4-height: 42px;
+  --font-h5-size: 24px;
+  --font-h5-height: 36px;
+  --font-h6-size: 16px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 20px;
+  --font-title-20-height: 32px;
+  --font-title-16-size: 16px;
+  --font-title-16-height: 24px;
+  --font-body-14-size: 14px;
+  --font-body-14-height: 24px;
+  --font-body-13-size: 13px;
+  --font-body-13-height: 20px;
+  --font-caption-12-size: 12px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 11px;
+  --font-caption-11-height: 16px;
+  --font-caption-10-size: 10px;
+  --font-caption-10-height: 14px;
+  --font-button-s-size: 12px;
+  --font-button-s-height: 16px;
+  --font-button-m-size: 14px;
+  --font-button-m-height: 20px;
+  --font-button-l-size: 16px;
+  --font-button-l-height: 24px;
+  --font-caption-2-size: 13px;
+  --font-caption-2-height: 20px;
+}
+
+/* normal — tablet */
+:root.normal-tablet {
+  --font-h1-size: 44px;
+  --font-h1-height: 66px;
+  --font-h2-size: 36px;
+  --font-h2-height: 54px;
+  --font-h3-size: 30px;
+  --font-h3-height: 45px;
+  --font-h4-size: 26px;
+  --font-h4-height: 38px;
+  --font-h5-size: 22px;
+  --font-h5-height: 32px;
+  --font-h6-size: 16px;
+  --font-h6-height: 24px;
+  --font-title-20-size: 18px;
+  --font-title-20-height: 28px;
+  --font-title-16-size: 15px;
+  --font-title-16-height: 22px;
+  --font-body-14-size: 13px;
+  --font-body-14-height: 22px;
+  --font-body-13-size: 12px;
+  --font-body-13-height: 18px;
+  --font-caption-12-size: 11px;
+  --font-caption-12-height: 16px;
+  --font-caption-11-size: 10px;
+  --font-caption-11-height: 14px;
+  --font-caption-10-size: 9px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 11px;
+  --font-button-s-height: 15px;
+  --font-button-m-size: 13px;
+  --font-button-m-height: 18px;
+  --font-button-l-size: 15px;
+  --font-button-l-height: 22px;
+  --font-caption-2-size: 12px;
+  --font-caption-2-height: 18px;
+}
+
+/* normal — mobile */
+:root.normal-mobile {
+  --font-h1-size: 38px;
+  --font-h1-height: 58px;
+  --font-h2-size: 32px;
+  --font-h2-height: 48px;
+  --font-h3-size: 26px;
+  --font-h3-height: 40px;
+  --font-h4-size: 22px;
+  --font-h4-height: 32px;
+  --font-h5-size: 18px;
+  --font-h5-height: 28px;
+  --font-h6-size: 14px;
+  --font-h6-height: 22px;
+  --font-title-20-size: 15px;
+  --font-title-20-height: 24px;
+  --font-title-16-size: 13px;
+  --font-title-16-height: 20px;
+  --font-body-14-size: 12px;
+  --font-body-14-height: 20px;
+  --font-body-13-size: 11px;
+  --font-body-13-height: 17px;
+  --font-caption-12-size: 10px;
+  --font-caption-12-height: 14px;
+  --font-caption-11-size: 9px;
+  --font-caption-11-height: 13px;
+  --font-caption-10-size: 8px;
+  --font-caption-10-height: 12px;
+  --font-button-s-size: 10px;
+  --font-button-s-height: 14px;
+  --font-button-m-size: 12px;
+  --font-button-m-height: 17px;
+  --font-button-l-size: 14px;
+  --font-button-l-height: 20px;
+  --font-caption-2-size: 11px;
+  --font-caption-2-height: 16px;
+}
+
+@layer components {
+  .text-h1 {
+    font-size: var(--font-h1-size);
+    line-height: var(--font-h1-height);
+    font-weight: 400;
+  }
+  .text-h1-medium {
+    font-size: var(--font-h1-size);
+    line-height: var(--font-h1-height);
+    font-weight: 500;
+  }
+  .text-h1-semibold {
+    font-size: var(--font-h1-size);
+    line-height: var(--font-h1-height);
+    font-weight: 600;
+  }
+  .text-h1-bold {
+    font-size: var(--font-h1-size);
+    line-height: var(--font-h1-height);
+    font-weight: 700;
+  }
+
+  .text-h2 {
+    font-size: var(--font-h2-size);
+    line-height: var(--font-h2-height);
+    font-weight: 400;
+  }
+  .text-h2-medium {
+    font-size: var(--font-h2-size);
+    line-height: var(--font-h2-height);
+    font-weight: 500;
+  }
+  .text-h2-semibold {
+    font-size: var(--font-h2-size);
+    line-height: var(--font-h2-height);
+    font-weight: 600;
+  }
+  .text-h2-bold {
+    font-size: var(--font-h2-size);
+    line-height: var(--font-h2-height);
+    font-weight: 700;
+  }
+
+  .text-h3 {
+    font-size: var(--font-h3-size);
+    line-height: var(--font-h3-height);
+    font-weight: 400;
+  }
+  .text-h3-medium {
+    font-size: var(--font-h3-size);
+    line-height: var(--font-h3-height);
+    font-weight: 500;
+  }
+  .text-h3-semibold {
+    font-size: var(--font-h3-size);
+    line-height: var(--font-h3-height);
+    font-weight: 600;
+  }
+  .text-h3-bold {
+    font-size: var(--font-h3-size);
+    line-height: var(--font-h3-height);
+    font-weight: 700;
+  }
+
+  .text-h4 {
+    font-size: var(--font-h4-size);
+    line-height: var(--font-h4-height);
+    font-weight: 400;
+  }
+  .text-h4-medium {
+    font-size: var(--font-h4-size);
+    line-height: var(--font-h4-height);
+    font-weight: 500;
+  }
+  .text-h4-semibold {
+    font-size: var(--font-h4-size);
+    line-height: var(--font-h4-height);
+    font-weight: 600;
+  }
+  .text-h4-bold {
+    font-size: var(--font-h4-size);
+    line-height: var(--font-h4-height);
+    font-weight: 700;
+  }
+
+  .text-h5 {
+    font-size: var(--font-h5-size);
+    line-height: var(--font-h5-height);
+    font-weight: 400;
+  }
+  .text-h5-medium {
+    font-size: var(--font-h5-size);
+    line-height: var(--font-h5-height);
+    font-weight: 500;
+  }
+  .text-h5-semibold {
+    font-size: var(--font-h5-size);
+    line-height: var(--font-h5-height);
+    font-weight: 600;
+  }
+  .text-h5-bold {
+    font-size: var(--font-h5-size);
+    line-height: var(--font-h5-height);
+    font-weight: 700;
+  }
+
+  .text-h6 {
+    font-size: var(--font-h6-size);
+    line-height: var(--font-h6-height);
+    font-weight: 400;
+  }
+  .text-h6-medium {
+    font-size: var(--font-h6-size);
+    line-height: var(--font-h6-height);
+    font-weight: 500;
+  }
+  .text-h6-semibold {
+    font-size: var(--font-h6-size);
+    line-height: var(--font-h6-height);
+    font-weight: 600;
+  }
+  .text-h6-bold {
+    font-size: var(--font-h6-size);
+    line-height: var(--font-h6-height);
+    font-weight: 700;
+  }
+
+  .text-title-20 {
+    font-size: var(--font-title-20-size);
+    line-height: var(--font-title-20-height);
+    font-weight: 400;
+  }
+  .text-title-20-medium {
+    font-size: var(--font-title-20-size);
+    line-height: var(--font-title-20-height);
+    font-weight: 500;
+  }
+  .text-title-20-semibold {
+    font-size: var(--font-title-20-size);
+    line-height: var(--font-title-20-height);
+    font-weight: 600;
+  }
+  .text-title-20-bold {
+    font-size: var(--font-title-20-size);
+    line-height: var(--font-title-20-height);
+    font-weight: 700;
+  }
+
+  .text-title-16 {
+    font-size: var(--font-title-16-size);
+    line-height: var(--font-title-16-height);
+    font-weight: 400;
+  }
+  .text-title-16-medium {
+    font-size: var(--font-title-16-size);
+    line-height: var(--font-title-16-height);
+    font-weight: 500;
+  }
+  .text-title-16-semibold {
+    font-size: var(--font-title-16-size);
+    line-height: var(--font-title-16-height);
+    font-weight: 600;
+  }
+  .text-title-16-bold {
+    font-size: var(--font-title-16-size);
+    line-height: var(--font-title-16-height);
+    font-weight: 700;
+  }
+
+  .text-body-14 {
+    font-size: var(--font-body-14-size);
+    line-height: var(--font-body-14-height);
+    font-weight: 400;
+  }
+  .text-body-14-medium {
+    font-size: var(--font-body-14-size);
+    line-height: var(--font-body-14-height);
+    font-weight: 500;
+  }
+  .text-body-14-semibold {
+    font-size: var(--font-body-14-size);
+    line-height: var(--font-body-14-height);
+    font-weight: 600;
+  }
+  .text-body-14-bold {
+    font-size: var(--font-body-14-size);
+    line-height: var(--font-body-14-height);
+    font-weight: 700;
+  }
+
+  .text-body-13 {
+    font-size: var(--font-body-13-size);
+    line-height: var(--font-body-13-height);
+    font-weight: 400;
+  }
+  .text-body-13-medium {
+    font-size: var(--font-body-13-size);
+    line-height: var(--font-body-13-height);
+    font-weight: 500;
+  }
+  .text-body-13-semibold {
+    font-size: var(--font-body-13-size);
+    line-height: var(--font-body-13-height);
+    font-weight: 600;
+  }
+  .text-body-13-bold {
+    font-size: var(--font-body-13-size);
+    line-height: var(--font-body-13-height);
+    font-weight: 700;
+  }
+
+  .text-caption-12 {
+    font-size: var(--font-caption-12-size);
+    line-height: var(--font-caption-12-height);
+    font-weight: 400;
+  }
+  .text-caption-12-medium {
+    font-size: var(--font-caption-12-size);
+    line-height: var(--font-caption-12-height);
+    font-weight: 500;
+  }
+  .text-caption-12-semibold {
+    font-size: var(--font-caption-12-size);
+    line-height: var(--font-caption-12-height);
+    font-weight: 600;
+  }
+  .text-caption-12-bold {
+    font-size: var(--font-caption-12-size);
+    line-height: var(--font-caption-12-height);
+    font-weight: 700;
+  }
+
+  .text-caption-11 {
+    font-size: var(--font-caption-11-size);
+    line-height: var(--font-caption-11-height);
+    font-weight: 400;
+  }
+  .text-caption-11-medium {
+    font-size: var(--font-caption-11-size);
+    line-height: var(--font-caption-11-height);
+    font-weight: 500;
+  }
+  .text-caption-11-semibold {
+    font-size: var(--font-caption-11-size);
+    line-height: var(--font-caption-11-height);
+    font-weight: 600;
+  }
+  .text-caption-11-bold {
+    font-size: var(--font-caption-11-size);
+    line-height: var(--font-caption-11-height);
+    font-weight: 700;
+  }
+
+  .text-caption-10 {
+    font-size: var(--font-caption-10-size);
+    line-height: var(--font-caption-10-height);
+    font-weight: 400;
+  }
+  .text-caption-10-medium {
+    font-size: var(--font-caption-10-size);
+    line-height: var(--font-caption-10-height);
+    font-weight: 500;
+  }
+  .text-caption-10-semibold {
+    font-size: var(--font-caption-10-size);
+    line-height: var(--font-caption-10-height);
+    font-weight: 600;
+  }
+  .text-caption-10-bold {
+    font-size: var(--font-caption-10-size);
+    line-height: var(--font-caption-10-height);
+    font-weight: 700;
+  }
+
+  .text-button-s {
+    font-size: var(--font-button-s-size);
+    line-height: var(--font-button-s-height);
+    font-weight: 400;
+  }
+  .text-button-s-medium {
+    font-size: var(--font-button-s-size);
+    line-height: var(--font-button-s-height);
+    font-weight: 500;
+  }
+  .text-button-s-semibold {
+    font-size: var(--font-button-s-size);
+    line-height: var(--font-button-s-height);
+    font-weight: 600;
+  }
+  .text-button-s-bold {
+    font-size: var(--font-button-s-size);
+    line-height: var(--font-button-s-height);
+    font-weight: 700;
+  }
+
+  .text-button-m {
+    font-size: var(--font-button-m-size);
+    line-height: var(--font-button-m-height);
+    font-weight: 400;
+  }
+  .text-button-m-medium {
+    font-size: var(--font-button-m-size);
+    line-height: var(--font-button-m-height);
+    font-weight: 500;
+  }
+  .text-button-m-semibold {
+    font-size: var(--font-button-m-size);
+    line-height: var(--font-button-m-height);
+    font-weight: 600;
+  }
+  .text-button-m-bold {
+    font-size: var(--font-button-m-size);
+    line-height: var(--font-button-m-height);
+    font-weight: 700;
+  }
+
+  .text-button-l {
+    font-size: var(--font-button-l-size);
+    line-height: var(--font-button-l-height);
+    font-weight: 400;
+  }
+  .text-button-l-medium {
+    font-size: var(--font-button-l-size);
+    line-height: var(--font-button-l-height);
+    font-weight: 500;
+  }
+  .text-button-l-semibold {
+    font-size: var(--font-button-l-size);
+    line-height: var(--font-button-l-height);
+    font-weight: 600;
+  }
+  .text-button-l-bold {
+    font-size: var(--font-button-l-size);
+    line-height: var(--font-button-l-height);
+    font-weight: 700;
+  }
+  .text-caption-2 {
+    font-size: var(--font-caption-2-size);
+    line-height: var(--font-caption-2-height);
+    font-weight: 400;
+  }
+  .text-caption-2-medium {
+    font-size: var(--font-caption-2-size);
+    line-height: var(--font-caption-2-height);
+    font-weight: 500;
+  }
+  .text-caption-2-semibold {
+    font-size: var(--font-caption-2-size);
+    line-height: var(--font-caption-2-height);
+    font-weight: 600;
+  }
+  .text-caption-2-bold {
+    font-size: var(--font-caption-2-size);
+    line-height: var(--font-caption-2-height);
+    font-weight: 700;
+  }
+}

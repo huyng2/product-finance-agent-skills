@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*
+secrets*
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+inventory.local.json
+*.local.json
